@@ -1,0 +1,65 @@
+# OS / editor
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# VS Code / Cursor
+.vscode/
+.cursor/
+
+# Python (backend)
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment files (avoid committing secrets)
+.env
+.env.*
+
+# Flutter / Dart (frontend)
+**/.dart_tool/
+**/.flutter-plugins/
+**/.flutter-plugins-dependencies/
+**/.pub-cache/
+**/build/
+
+# Flutter Android/Gradle
+**/android/.gradle/
+**/android/local.properties
+**/android/gradle.properties
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/*.keystore
+**/*.jks
+
+# Dart/Flutter symbolication artifacts
+app.*.symbols
+app.*.map.json
+
+# Firebase
+firebase-debug.log
+firebase-debug.*.log
+
+# Firebase service accounts
+*service-account*.json
+firebase-adminsdk*.json
+
+# FlutterFire generated config (optional)
+**/firebase_options.dart
+
+# Coverage
+coverage/
